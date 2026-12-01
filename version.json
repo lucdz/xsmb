@@ -1,5 +1,5 @@
 {
-  "version": "20261129-1933",
-  "url": "https://cdn.jsdelivr.net/gh/lucdz/xsmb@4ae9da17ac0db63820839374be6fe06aaf55e8cf/model.tflite",
-  "sha256": "8b2c5fdde1afea3ee21b14f615a0e85e3f5629db65b995a9f86a4efe09752f03"
+  "version": "20261201-0022",
+  "url": "https://cdn.jsdelivr.net/gh/lucdz/xsmb@3bf8c5f669c6837be5cac423e26a65f51114474a/model.tflite",
+  "sha256": "2180dc0d2de37de5c5ac327e8aab9c32b08484bfaca260f05b965b4aad8ea6f9"
 }
